@@ -1,4 +1,4 @@
-robots.txt — thegeniussongusa.com — 2026-05-07
+# robots.txt — thegeniussong-usa.vercel.app — 2026-12-01
 User-agent: Googlebot
 Allow: /
 Crawl-delay: 2
@@ -26,4 +26,4 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://thegeniussongusa.com/sitemap.xml
+Sitemap: https://thegeniussong-usa.vercel.app/sitemap.xml
