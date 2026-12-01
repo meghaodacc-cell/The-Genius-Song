@@ -15,13 +15,6 @@
       toggleMenu();
     });
 
-    hb.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        toggleMenu();
-      }
-    });
-
     mm.querySelectorAll('a').forEach(function (link) {
       link.addEventListener('click', function () {
         toggleMenu(false);
