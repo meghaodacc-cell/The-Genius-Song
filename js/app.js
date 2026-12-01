@@ -1,6 +1,7 @@
 (function () {
   var hb = document.getElementById('hb');
   var mm = document.getElementById('mm');
+  var bar = document.getElementById('read-bar');
 
   function toggleMenu(forceOpen) {
     if (!hb || !mm) return;
@@ -37,4 +38,13 @@
       btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
     });
   });
+
+  if (bar) {
+    window.addEventListener('scroll', function () {
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - doc.clientHeight;
+      var pct = max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0;
+      bar.style.width = pct.toFixed(1) + '%';
+    }, { passive: true });
+  }
 })();
