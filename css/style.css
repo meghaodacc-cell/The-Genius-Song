@@ -229,6 +229,58 @@ footer{background:#010307;padding:40px 24px 24px;border-top:3px solid var(--vio)
 .fcp{text-align:center;font-size:.8rem;color:rgba(255,255,255,.18);margin-top:12px}
 .fcp a{color:rgba(255,255,255,.30);text-decoration:none}
 
+/* TABLES (Brainwave Bands & Comparison) */
+.tbl-sec{background:var(--white);padding:56px 24px}
+.tbl-sec.alt{background:var(--off)}
+.tbl-in{max-width:1060px;margin:0 auto}
+.tbl-lead{font-size:1rem;line-height:1.80;color:var(--muted);margin-bottom:24px}
+.tbl-lead strong{color:var(--txt)}
+.tbl-wrap{overflow-x:auto;border-radius:var(--rc);box-shadow:var(--sh);border:1px solid var(--bdr-l);background:var(--white)}
+.cmp-tbl{width:100%;border-collapse:collapse;min-width:640px;text-align:left;font-size:.93rem}
+.cmp-tbl th{background:var(--mid-d);color:var(--white);padding:14px 18px;font-weight:800;font-size:.84rem;text-transform:uppercase;letter-spacing:.5px;border-bottom:3px solid var(--vio)}
+.cmp-tbl td{padding:14px 18px;border-bottom:1px solid var(--bdr-l);color:var(--muted);line-height:1.6;vertical-align:top}
+.cmp-tbl tr:last-child td{border-bottom:none}
+.cmp-tbl tr.hl-row td{background:var(--vio-xp);color:var(--txt);font-weight:600}
+.cmp-tbl td strong{color:var(--mid-l)}
+
+/* NEURAL REVIVE / MECHANISM STEPS */
+.mech-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}
+.mech-card{background:var(--vio-xp);border:1px solid rgba(139,92,246,.22);border-radius:var(--rc);padding:20px 22px}
+.mech-card h3{font-size:.9rem;font-weight:800;color:var(--vio-d);text-transform:uppercase;letter-spacing:.4px;margin-bottom:6px}
+.mech-card p{font-size:.93rem;line-height:1.72;color:var(--muted);margin:0}
+
+/* TIMELINE (Day 1 -> Day 90) */
+.tl-sec{background:var(--mid-m);padding:60px 24px}
+.tl-grid{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tl-card{background:rgba(255,255,255,.05);border:1px solid rgba(139,92,246,.28);border-top:3px solid var(--amb);border-radius:var(--rc);padding:22px 20px}
+.tl-badge{display:inline-block;background:var(--vio);color:var(--white);font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.8px;padding:4px 10px;border-radius:4px;margin-bottom:12px}
+.tl-card h3{font-size:.95rem;font-weight:800;color:var(--white);margin-bottom:8px}
+.tl-card p{font-size:.9rem;line-height:1.72;color:rgba(255,255,255,.72);margin:0}
+
+/* PROS & CONS / FIT VS SKIP */
+.pc-sec{background:var(--stone);padding:60px 24px}
+.pc-sec.white{background:var(--white)}
+.pc-grid{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pc-box{background:var(--white);border:1px solid var(--bdr-l);border-radius:var(--rc);padding:26px 24px;box-shadow:var(--sh)}
+.pc-pros{border-top:4px solid var(--vio)}
+.pc-cons{border-top:4px solid var(--amb)}
+.pc-box h3{font-size:1.05rem;font-weight:900;color:var(--mid-l);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.pc-box ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.pc-box li{font-size:.94rem;line-height:1.68;color:var(--muted);padding-left:24px;position:relative}
+.pc-pros li::before{content:"✔";position:absolute;left:0;color:var(--vio-d);font-weight:900}
+.pc-cons li::before{content:"✕";position:absolute;left:0;color:var(--amb-d);font-weight:900}
+
+/* FEATURES + BENEFITS */
+.fb-list{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.fb-list li{font-size:.94rem;line-height:1.68;color:var(--muted);padding-left:22px;position:relative}
+.fb-list li::before{content:"✓";position:absolute;left:0;color:var(--vio-d);font-weight:900}
+
+/* CHECKOUT STEPS */
+.chk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}
+.chk-card{background:var(--off);border:1px solid var(--bdr-l);border-top:3px solid var(--vio);border-radius:var(--rc);padding:20px 18px}
+.chk-card h3{font-size:.88rem;font-weight:800;color:var(--mid-l);text-transform:uppercase;letter-spacing:.4px;margin-bottom:6px}
+.chk-card p{font-size:.9rem;line-height:1.68;color:var(--muted);margin:0}
+
 /* RESPONSIVE */
-@media(max-width:960px){.hi{grid-template-columns:1fr;gap:36px}.hig{order:1}.hc{order:2}.win{grid-template-columns:1fr;gap:32px}.brow{grid-template-columns:1fr}.bdiv{display:none}.bcol-bad{border-right:1px solid var(--bdr-l);border-bottom:2px solid var(--vio)}.bcol-good{border-left:1px solid var(--bdr-l)}.guin{grid-template-columns:1fr;text-align:center}.rg{grid-template-columns:1fr 1fr}.wfg{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.nm{display:none}.hb{display:flex}.strip{flex-direction:column;align-items:center;padding:12px 16px}.ss{border-right:none}.hero{padding:48px 20px}.hero h1{font-size:1.85rem}.stb h2{font-size:1.45rem}.rg,.wfg{grid-template-columns:1fr}.hero,.wi,.baf,.how,.sci,.wfor,.gua,.fqs,.ord,.cta{padding:44px 16px}.pi,.inf{padding:28px 14px}.pb{padding:30px 16px 10px}.cta h2{font-size:1.5rem}.ccp{font-size:2rem}}
+@media(max-width:960px){.hi{grid-template-columns:1fr;gap:36px}.hig{order:1}.hc{order:2}.win{grid-template-columns:1fr;gap:32px}.brow{grid-template-columns:1fr}.bdiv{display:none}.bcol-bad{border-right:1px solid var(--bdr-l);border-bottom:2px solid var(--vio)}.bcol-good{border-left:1px solid var(--bdr-l)}.guin{grid-template-columns:1fr;text-align:center}.rg{grid-template-columns:1fr 1fr}.wfg{grid-template-columns:1fr 1fr}.tl-grid{grid-template-columns:1fr 1fr}.pc-grid,.mech-grid,.chk-grid,.fb-list{grid-template-columns:1fr}}
+@media(max-width:640px){.nm{display:none}.hb{display:flex}.strip{flex-direction:column;align-items:center;padding:12px 16px}.ss{border-right:none}.hero{padding:48px 20px}.hero h1{font-size:1.85rem}.stb h2{font-size:1.45rem}.rg,.wfg,.tl-grid{grid-template-columns:1fr}.hero,.wi,.baf,.how,.sci,.wfor,.gua,.fqs,.ord,.cta,.tbl-sec,.tl-sec,.pc-sec{padding:44px 16px}.pi,.inf{padding:28px 14px}.pb{padding:30px 16px 10px}.cta h2{font-size:1.5rem}.ccp{font-size:2rem}}
